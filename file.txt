@@ -1,0 +1,7 @@
+IBM lab work:
+Create a new Branch
+Add changes
+Commit changes
+Pull request 
+Merge
+Delte the old branch
